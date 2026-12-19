@@ -4,358 +4,297 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Untuk Sarah Salimah 💚</title>
+<title>For Sarah Salimah 💚</title>
 
 <style>
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
+  box-sizing: border-box;
 }
 
 body {
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    overflow: hidden;
-    background: linear-gradient(135deg, #b7e4c7, #d8f3dc, #95d5b2);
-    background-size: 400% 400%;
-    animation: bg 10s ease infinite;
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #b8e6c5, #e5f5d5, #b6e2c0);
+  background-size: 300% 300%;
+  animation: bg 10s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+  padding: 25px 12px;
 }
 
 @keyframes bg {
-    0% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-    100% { background-position: 0% 50%; }
+  0%,100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
 }
 
 .card {
-    position: relative;
-    z-index: 2;
-    width: min(90%, 650px);
-    padding: 45px 30px;
-    border-radius: 25px;
-    text-align: center;
-    color: #155c36;
-    background: rgba(255,255,255,0.4);
-    backdrop-filter: blur(12px);
-    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  width: min(570px, 95vw);
+  min-height: 580px;
+  padding: 35px 22px;
+  border-radius: 30px;
+  background: rgba(255,255,255,.72);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 15px 45px rgba(40,100,60,.2);
+  text-align: center;
+  position: relative;
+  z-index: 2;
 }
 
 h1 {
-    font-size: 36px;
-    margin-bottom: 25px;
+  color: #286c45;
+  font-size: clamp(27px, 6vw, 38px);
 }
 
 p {
-    font-size: 24px;
-    line-height: 1.6;
+  color: #52735d;
+  font-size: 17px;
+  line-height: 1.7;
 }
 
 button {
-    margin-top: 30px;
-    padding: 14px 28px;
-    border: none;
-    border-radius: 12px;
-    background: white;
-    color: #219653;
-    font-size: 18px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.3s;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 30px;
+  background: #368b58;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 18px;
+  box-shadow: 0 5px 15px #368b5840;
 }
 
 button:hover {
-    transform: scale(1.08);
-    background: #e0ffe8;
+  transform: scale(1.06);
 }
 
-/* Lovebird terbang */
+.slide2 {
+  display: none;
+}
+
+.animals {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.animal {
+  position: absolute;
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0) rotate(-4deg); }
+  50% { transform: translateY(-15px) rotate(5deg); }
+}
+
+.heart {
+  position: absolute;
+  font-size: 48px;
+  animation: heartFloat 4s ease-in-out infinite;
+  filter: drop-shadow(0 4px 5px #e76a9a55);
+}
+
+@keyframes heartFloat {
+  0%,100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-20px) scale(1.2); }
+}
+
 .bird {
-    position: absolute;
-    z-index: 1;
-    font-size: 45px;
-    animation: fly 5s ease-in-out infinite;
-    pointer-events: none;
+  width: 145px;
+  height: 125px;
+  filter: drop-shadow(0 7px 5px #335c3333);
 }
 
-.bird1 { top: 10%; left: 10%; }
-.bird2 { top: 15%; right: 10%; animation-delay: 1s; }
-.bird3 { bottom: 12%; left: 12%; animation-delay: 2s; }
-.bird4 { bottom: 10%; right: 12%; animation-delay: 0.5s; }
-
-@keyframes fly {
-    0%, 100% { transform: translateY(0) rotate(-8deg); }
-    50% { transform: translateY(-22px) rotate(8deg); }
+.bird.small {
+  width: 90px;
+  height: 80px;
 }
 
-/* Animasi slide */
-@keyframes appear {
-    from {
-        opacity: 0;
-        transform: translateY(25px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+.man {
+  width: min(330px, 90%);
+  height: auto;
+  margin: 5px auto;
+  display: block;
 }
 
-/* Slide kedua */
-#slide2 {
-    display: none;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    min-height: 300px;
+.logo {
+  font-weight: 900;
+  font-size: 25px;
+  color: #278a50;
+  margin-top: 15px;
 }
 
-#slide2 h1 {
-    font-size: clamp(30px, 7vw, 48px);
-    color: #155c36;
-    margin-bottom: 15px;
+.logo span {
+  color: #e5a92e;
 }
 
-/* Ilustrasi */
-.gift-illustration {
-    width: 100%;
-    max-width: 330px;
-    margin: 5px auto 15px;
-    display: block;
+#slide2 h2 {
+  color: #2d7549;
+  margin-bottom: 5px;
 }
 
-.gift-illustration svg {
-    width: 100%;
-    height: auto;
-    overflow: visible;
-}
-
-/* Logo Transjakarta ilustratif */
-.tj-logo {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 12px 20px;
-    border-radius: 15px;
-    background: white;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
-}
-
-.tj-symbol {
-    width: 38px;
-    height: 27px;
-    border: 5px solid #008b70;
-    border-radius: 8px 8px 4px 4px;
-    position: relative;
-}
-
-.tj-symbol::before,
-.tj-symbol::after {
-    content: "";
-    position: absolute;
-    bottom: -9px;
-    width: 7px;
-    height: 5px;
-    background: #008b70;
-}
-
-.tj-symbol::before { left: 3px; }
-.tj-symbol::after { right: 3px; }
-
-.tj-name {
-    font-size: 23px;
-    font-weight: bold;
-    color: #008b70;
-}
-
-.small-text {
-    font-size: 19px;
-    color: #287a4b;
-    margin-top: 15px;
-}
-
-@media(max-width: 600px) {
-    .card {
-        padding: 30px 20px;
-    }
-
-    h1 {
-        font-size: 28px;
-    }
-
-    p {
-        font-size: 19px;
-    }
-
-    .bird {
-        font-size: 30px;
-    }
-
-    .gift-illustration {
-        max-width: 280px;
-    }
+@media(max-width:600px) {
+  .card {
+    min-height: 540px;
+    padding: 25px 15px;
+  }
+  .bird {
+    width: 105px;
+    height: 95px;
+  }
+  .bird.small {
+    width: 70px;
+    height: 65px;
+  }
+  .heart {
+    font-size: 34px;
+  }
 }
 </style>
 </head>
 
 <body>
 
-<!-- Lovebird di background -->
-<div class="bird bird1">🦜</div>
-<div class="bird bird2">🦜</div>
-<div class="bird bird3">💚🦜</div>
-<div class="bird bird4">🦜💚</div>
+<!-- DEKORASI BURUNG, KUCING, DAN LOVE -->
+<div class="animals">
 
-<!-- SLIDE PERTAMA -->
-<div class="card" id="slide1">
+  <!-- Lovebird hijau-kuning -->
+  <svg class="animal bird" style="left:2%;top:8%" viewBox="0 0 150 125">
+    <ellipse cx="70" cy="75" rx="42" ry="34" fill="#62bd50"/>
+    <ellipse cx="81" cy="78" rx="23" ry="28" fill="#f3d84c"/>
+    <circle cx="103" cy="40" r="27" fill="#54b849"/>
+    <path d="M126 40 Q148 45 126 55 Q120 49 126 40" fill="#ef9a38"/>
+    <circle cx="111" cy="34" r="4" fill="#202020"/>
+    <path d="M55 57 Q15 35 36 93 Q54 101 75 82" fill="#328e50"/>
+    <path d="M68 106 L62 120 M82 105 L88 120" stroke="#a66b35" stroke-width="4"/>
+  </svg>
 
-    <h1>💚 Halo Sarah Salimah 💚</h1>
+  <!-- Lovebird kedua -->
+  <svg class="animal bird" style="right:1%;top:18%;animation-delay:1s" viewBox="0 0 150 125">
+    <ellipse cx="70" cy="75" rx="42" ry="34" fill="#e9cb3e"/>
+    <ellipse cx="81" cy="78" rx="23" ry="28" fill="#69bd55"/>
+    <circle cx="103" cy="40" r="27" fill="#e8cf45"/>
+    <path d="M126 40 Q148 45 126 55 Q120 49 126 40" fill="#e98538"/>
+    <circle cx="111" cy="34" r="4" fill="#202020"/>
+    <path d="M55 57 Q15 35 36 93 Q54 101 75 82" fill="#dcae32"/>
+    <path d="M68 106 L62 120 M82 105 L88 120" stroke="#a66b35" stroke-width="4"/>
+  </svg>
 
-    <p>
-        Ini Alvin.<br><br>
-        Happy Weekend ya! 🌸<br><br>
-        Lov u 💚
-    </p>
+  <!-- Parkit -->
+  <svg class="animal bird small" style="left:7%;bottom:12%" viewBox="0 0 150 125">
+    <ellipse cx="70" cy="75" rx="42" ry="34" fill="#69c9d4"/>
+    <circle cx="103" cy="40" r="27" fill="#78d6db"/>
+    <path d="M126 40 Q148 45 126 55 Q120 49 126 40" fill="#eaa13a"/>
+    <circle cx="111" cy="34" r="4" fill="#222"/>
+    <path d="M55 57 Q15 35 36 93 L75 82" fill="#3a9eaf"/>
+    <path d="M68 106 L62 120 M82 105 L88 120" stroke="#a66b35" stroke-width="4"/>
+  </svg>
 
-    <button onclick="nextSlide()">
-        Klik Aku ✨
-    </button>
+  <!-- Parkit kedua -->
+  <svg class="animal bird small" style="right:7%;bottom:8%;animation-delay:2s" viewBox="0 0 150 125">
+    <ellipse cx="70" cy="75" rx="42" ry="34" fill="#75bd4d"/>
+    <circle cx="103" cy="40" r="27" fill="#8bd15d"/>
+    <path d="M126 40 Q148 45 126 55 Q120 49 126 40" fill="#eaa13a"/>
+    <circle cx="111" cy="34" r="4" fill="#222"/>
+    <path d="M55 57 Q15 35 36 93 L75 82" fill="#4c963d"/>
+    <path d="M68 106 L62 120 M82 105 L88 120" stroke="#a66b35" stroke-width="4"/>
+  </svg>
 
+  <div class="animal" style="left:5%;top:48%;font-size:55px">🐱</div>
+  <div class="animal" style="right:5%;top:58%;font-size:55px;animation-delay:1s">🐈</div>
+
+  <div class="heart" style="left:23%;top:7%">💚</div>
+  <div class="heart" style="right:24%;top:5%;animation-delay:1s">❤️</div>
+  <div class="heart" style="left:18%;bottom:25%;animation-delay:2s">💕</div>
+  <div class="heart" style="right:18%;bottom:25%;animation-delay:1.5s">💗</div>
 </div>
 
-<!-- SLIDE KEDUA -->
-<div class="card" id="slide2">
+<div class="card">
 
-    <h1>FROM ALVIN GANTENG</h1>
-
-    <!-- Ilustrasi cowok dan bunga matahari -->
-    <div class="gift-illustration">
-    <svg viewBox="0 0 340 270"
-         xmlns="http://www.w3.org/2000/svg">
-
-        <!-- Background -->
-        <circle cx="170" cy="135" r="115"
-                fill="#d8f3dc"/>
-
-        <!-- Badan cowok -->
-        <path d="M105 255 Q105 185 170 180 Q235 185 235 255"
-              fill="#26734d"/>
-
-        <!-- Leher -->
-        <rect x="151" y="145" width="38" height="40"
-              rx="12" fill="#e8b28c"/>
-
-        <!-- Kepala -->
-        <ellipse cx="170" cy="112" rx="43" ry="49"
-                 fill="#f2c6a5"/>
-
-        <!-- Rambut -->
-        <path d="M128 105 Q120 54 165 57 Q211 48 215 102
-                 Q194 77 170 80 Q147 77 128 105"
-              fill="#30251f"/>
-
-        <!-- Mata -->
-        <circle cx="155" cy="115" r="3" fill="#30251f"/>
-        <circle cx="185" cy="115" r="3" fill="#30251f"/>
-
-        <!-- Senyum -->
-        <path d="M157 132 Q170 144 184 132"
-              fill="none" stroke="#9c5547"
-              stroke-width="2.5" stroke-linecap="round"/>
-
-        <!-- Lengan -->
-        <path d="M204 195 Q245 174 258 135"
-              stroke="#e8b28c" stroke-width="19"
-              fill="none" stroke-linecap="round"/>
-
-        <!-- Batang bunga -->
-        <path d="M258 143 Q270 105 258 65"
-              stroke="#378b4d" stroke-width="5"
-              fill="none"/>
-
-        <!-- Daun -->
-        <ellipse cx="244" cy="111" rx="13" ry="6"
-                 fill="#55a85c"
-                 transform="rotate(30 244 111)"/>
-
-        <ellipse cx="270" cy="91" rx="13" ry="6"
-                 fill="#55a85c"
-                 transform="rotate(-30 270 91)"/>
-
-        <!-- Kelopak bunga matahari -->
-        <g fill="#ffc928">
-            <ellipse cx="258" cy="43" rx="9" ry="19"/>
-            <ellipse cx="258" cy="43" rx="9" ry="19"
-                     transform="rotate(45 258 65)"/>
-            <ellipse cx="258" cy="43" rx="9" ry="19"
-                     transform="rotate(90 258 65)"/>
-            <ellipse cx="258" cy="43" rx="9" ry="19"
-                     transform="rotate(135 258 65)"/>
-            <ellipse cx="258" cy="43" rx="9" ry="19"
-                     transform="rotate(180 258 65)"/>
-            <ellipse cx="258" cy="43" rx="9" ry="19"
-                     transform="rotate(225 258 65)"/>
-            <ellipse cx="258" cy="43" rx="9" ry="19"
-                     transform="rotate(270 258 65)"/>
-            <ellipse cx="258" cy="43" rx="9" ry="19"
-                     transform="rotate(315 258 65)"/>
-        </g>
-
-        <!-- Tengah bunga -->
-        <circle cx="258" cy="65" r="16" fill="#75421e"/>
-        <circle cx="253" cy="60" r="2" fill="#e7b15c"/>
-        <circle cx="263" cy="69" r="2" fill="#e7b15c"/>
-
-        <!-- Lovebird di pundak -->
-        <ellipse cx="207" cy="171" rx="16" ry="19"
-                 fill="#69bd69"/>
-
-        <ellipse cx="213" cy="177" rx="9" ry="12"
-                 fill="#f6d44b"/>
-
-        <circle cx="208" cy="153" r="12"
-                fill="#65b95e"/>
-
-        <circle cx="212" cy="151" r="2" fill="#222"/>
-
-        <path d="M219 154 L229 158 L219 161 Z"
-              fill="#ed8c38"/>
-
-        <path d="M199 187 L196 193 M211 189 L211 194"
-              stroke="#a96c35" stroke-width="2"/>
-
-        <!-- Hiasan -->
-        <text x="95" y="90" font-size="20">💚</text>
-        <text x="285" y="185" font-size="18">✨</text>
-
-    </svg>
-    </div>
-
-    <!-- Logo Transjakarta -->
-    <div class="tj-logo">
-        <div class="tj-symbol"></div>
-        <div class="tj-name">transjakarta</div>
-    </div>
-
-    <p class="small-text">
-        With Love 💚
+  <div id="slide1">
+    <div style="font-size:55px">🌻💚</div>
+    <h1>Halo Sarah Salimah!</h1>
+    <p>
+      Ini Alvin. Hehe.<br>
+      Happy Weekend ya!<br>
+      Semoga hari kamu selalu menyenangkan.
     </p>
+    <div style="font-size:35px">🐦 🐱 🦜</div>
+    <button onclick="nextSlide()">Klik Aku 💚</button>
+  </div>
+
+  <div id="slide2" class="slide2">
+    <h2>FROM ALVIN GANTENG</h2>
+    <p>Special delivery buat Sarah 🌻</p>
+
+    <!-- Ilustrasi Alvin memberikan bunga -->
+    <svg class="man" viewBox="0 0 340 310">
+      <!-- Bayangan -->
+      <ellipse cx="170" cy="292" rx="105" ry="10" fill="#b2cbb6"/>
+
+      <!-- Badan -->
+      <path d="M90 285 Q90 165 170 165 Q250 165 250 285Z" fill="#398a58"/>
+      <path d="M145 166 L170 205 L195 166" fill="#f7f3e8"/>
+
+      <!-- Kepala -->
+      <circle cx="170" cy="112" r="51" fill="#e9b58f"/>
+      <path d="M120 103 Q112 42 174 51 Q224 47 220 105 Q194 70 159 81 Q139 95 120 103" fill="#34271f"/>
+      <circle cx="153" cy="116" r="4" fill="#333"/>
+      <circle cx="187" cy="116" r="4" fill="#333"/>
+      <path d="M160 137 Q170 145 181 137" fill="none" stroke="#a75b50" stroke-width="3" stroke-linecap="round"/>
+
+      <!-- Tangan -->
+      <path d="M102 190 Q58 174 52 125" fill="none" stroke="#398a58" stroke-width="24" stroke-linecap="round"/>
+      <path d="M52 125 Q40 111 48 102" fill="none" stroke="#e9b58f" stroke-width="15" stroke-linecap="round"/>
+
+      <!-- Batang bunga -->
+      <path d="M48 109 Q30 72 48 44" stroke="#398a58" stroke-width="5" fill="none"/>
+      <path d="M39 78 Q15 60 22 91 Q40 95 39 78" fill="#58a95d"/>
+
+      <!-- Bunga matahari -->
+      <g transform="translate(48 39)">
+        <g fill="#f5bd36">
+          <ellipse cx="0" cy="-22" rx="9" ry="18"/>
+          <ellipse cx="0" cy="22" rx="9" ry="18"/>
+          <ellipse cx="-22" cy="0" rx="18" ry="9"/>
+          <ellipse cx="22" cy="0" rx="18" ry="9"/>
+          <ellipse cx="-16" cy="-16" rx="9" ry="17" transform="rotate(-45 -16 -16)"/>
+          <ellipse cx="16" cy="-16" rx="9" ry="17" transform="rotate(45 16 -16)"/>
+          <ellipse cx="-16" cy="16" rx="9" ry="17" transform="rotate(45 -16 16)"/>
+          <ellipse cx="16" cy="16" rx="9" ry="17" transform="rotate(-45 16 16)"/>
+        </g>
+        <circle r="15" fill="#704321"/>
+      </g>
+
+      <!-- Lovebird di bahu -->
+      <g transform="translate(235 165)">
+        <ellipse cx="0" cy="10" rx="24" ry="20" fill="#54b94c"/>
+        <ellipse cx="8" cy="12" rx="12" ry="17" fill="#f0d64b"/>
+        <circle cx="15" cy="-13" r="17" fill="#65c052"/>
+        <path d="M30 -13 Q43 -8 30 0" fill="#e98d34"/>
+        <circle cx="20" cy="-17" r="2.8" fill="#222"/>
+        <path d="M-8 0 Q-30 -15 -19 23" fill="#318a48"/>
+      </g>
+    </svg>
+
+    <div class="logo">TRAN<span>S</span>JAKARTA 💚</div>
+    <p>
+      Satu bunga matahari untuk kamu.<br>
+      Semoga senyummu selalu mekar! 🌻
+    </p>
+    <div style="font-size:35px">💚 💗 🐦</div>
+  </div>
 
 </div>
 
 <script>
 function nextSlide() {
-    const first = document.getElementById("slide1");
-    const second = document.getElementById("slide2");
-
-    first.style.display = "none";
-    second.style.display = "flex";
-
-    second.style.animation = "none";
-    second.offsetHeight;
-    second.style.animation = "appear 1s ease";
+  document.getElementById("slide1").style.display = "none";
+  document.getElementById("slide2").style.display = "block";
 }
 </script>
 
